@@ -12,74 +12,59 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Riana =====
-[1]Riana       |18:54:06 | 02-12-2026| login OK @rianaodelia | score=3890 rank=1696
-[1]Riana       |18:54:06 | 02-12-2026| serverTime=2026-12-02T18:54:06.000Z local=2026-12-02T18:54:06.769Z
+[1]Riana       |03:37:49 | 03-12-2026| login OK @rianaodelia | score=4000 rank=1528
+[1]Riana       |03:37:49 | 03-12-2026| serverTime=2026-12-03T03:37:49.000Z local=2026-12-03T03:37:49.804Z
 --> [1]Riana menjalankan: Claim Daily
-[1]Riana       |18:54:08 | 02-12-2026| daily: OK +10 poin score=3900
---> [1]Riana menjalankan: Auto All Tasks (10 pending)
-[1]Riana       |18:54:09 | 02-12-2026| [1/10] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rianaodelia/status/2128200526780017455
-[1]Riana       |18:54:09 | 02-12-2026| delay 10s...
-[1]Riana       |18:54:20 | 02-12-2026| [2/10] 19e0cd6e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rianaodelia/status/2128200804397353784
-[1]Riana       |18:54:20 | 02-12-2026| delay 10s...
-[1]Riana       |18:54:31 | 02-12-2026| [3/10] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rianaodelia/status/2128200867909136659
-[1]Riana       |18:54:31 | 02-12-2026| delay 10s...
-[1]Riana       |18:54:42 | 02-12-2026| [4/10] 4dbb399e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rianaodelia/status/2128200735126120960
-[1]Riana       |18:54:42 | 02-12-2026| delay 10s...
-[1]Riana       |18:54:54 | 02-12-2026| [5/10] 29889954 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rianaodelia/status/2128200626688311386
-[1]Riana       |18:54:54 | 02-12-2026| delay 10s...
-[1]Riana       |18:55:05 | 02-12-2026| [6/10] ff371c30 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rianaodelia/status/2128200740489609684
-[1]Riana       |18:55:05 | 02-12-2026| delay 10s...
-[1]Riana       |18:55:16 | 02-12-2026| [7/10] a885951c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rianaodelia/status/2128200892926142092
-[1]Riana       |18:55:16 | 02-12-2026| delay 10s...
-[1]Riana       |18:55:27 | 02-12-2026| [8/10] 00f2659d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rianaodelia/status/2128201112189020383
-[1]Riana       |18:55:27 | 02-12-2026| delay 10s...
-[1]Riana       |18:55:39 | 02-12-2026| [9/10] dffe85e8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rianaodelia/status/2128200970848841673
-[1]Riana       |18:55:39 | 02-12-2026| delay 10s...
-[1]Riana       |18:55:50 | 02-12-2026| [10/10] 38886cc5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rianaodelia/status/2128200996538016780
-[1]Riana       |18:55:50 | 02-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Riana       |18:55:51 | 02-12-2026| [1/1] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128198907155145 | proof=https://x.com/rianaodelia/status/2128200951890591082
+[1]Riana       |03:37:51 | 03-12-2026| daily: sudah klaim (already=true) score=4000
+--> [1]Riana menjalankan: Auto All Tasks (2 pending)
+[1]Riana       |03:37:52 | 03-12-2026| [1/2] 230fa3a0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/rianaodelia/status/2128332425981924428
+[1]Riana       |03:37:52 | 03-12-2026| delay 10s...
+[1]Riana       |03:38:04 | 03-12-2026| [2/2] ea5cf843 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/rianaodelia/status/2128332481964684403
+[1]Riana       |03:38:04 | 03-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Riana       |03:38:05 | 03-12-2026| [1/1] 230fa3a0 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128316513841230 | proof=https://x.com/rianaodelia/status/2128332332642937590
 --> [1]Riana menjalankan: Watch Anime
-[1]Riana       |18:55:51 | 02-12-2026| watch: semua video sudah completed
+[1]Riana       |03:38:05 | 03-12-2026| watch: semua video sudah completed
 --> [1]Riana menjalankan: Read Article
-[1]Riana       |18:55:51 | 02-12-2026| news: 35/35 artikel selesai dibaca
-[1]Riana       |18:55:52 | 02-12-2026| mint eligibility: {"userId":"1748250050420207616","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@rianaodelia","status":"submitted","revision":"aef4b1fd-e13c-45db-9773-e4224264c0
-[1]Riana       |18:55:52 | 02-12-2026| news: semua artikel sudah dibaca
+[1]Riana       |03:38:06 | 03-12-2026| news: 35/37 artikel selesai dibaca
+[1]Riana       |03:38:06 | 03-12-2026| mint eligibility: {"userId":"1748250050420207616","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@rianaodelia","status":"submitted","revision":"aef4b1fd-e13c-45db-9773-e4224264c0
+[1]Riana       |03:38:12 | 03-12-2026| news [1/2] oshi-cashtag-on-x-2026-12: OK completed=36
+[1]Riana       |03:38:21 | 03-12-2026| news [2/2] oshi-cashback-swap-2026-12: OK completed=37
 --> [1]Riana menjalankan: Quiz Anime
 --> [1]Riana menjalankan: Music Missions (realtime, bisa lama!)
-[1]Riana       |18:55:53 | 02-12-2026| music: kedua misi sudah tercapai, stop
-[1]Riana       |18:55:54 | 02-12-2026| mission music-listens-10: sudah diklaim
-[1]Riana       |18:55:54 | 02-12-2026| mission music-minutes-30: sudah diklaim
-[1]Riana       |18:55:54 | 02-12-2026| mission anime-completed-3: sudah diklaim
+[1]Riana       |03:38:24 | 03-12-2026| music: kedua misi sudah tercapai, stop
+[1]Riana       |03:38:25 | 03-12-2026| mission music-listens-10: sudah diklaim
+[1]Riana       |03:38:25 | 03-12-2026| mission music-minutes-30: sudah diklaim
+[1]Riana       |03:38:25 | 03-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Riana menjalankan: Claim Missions
-[1]Riana       |18:55:54 | 02-12-2026| mission music-listens-10: sudah diklaim
-[1]Riana       |18:55:54 | 02-12-2026| mission music-minutes-30: sudah diklaim
-[1]Riana       |18:55:54 | 02-12-2026| mission anime-completed-3: sudah diklaim
+[1]Riana       |03:38:25 | 03-12-2026| mission music-listens-10: sudah diklaim
+[1]Riana       |03:38:25 | 03-12-2026| mission music-minutes-30: sudah diklaim
+[1]Riana       |03:38:25 | 03-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Riana menjalankan: Check Eligibility
 
 --- eligibility [1]Riana ---
-  @rianaodelia | score=3890 rank=1696
-  tasks    [##########----------] 11/21
+  @rianaodelia | score=4000 rank=1528
+  tasks    [##################--] 19/21
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
   quiz     [?]
   watch    [####################] 22/17
   music    [#################---] 11/13
-  artikel  [####################] 35/35
+  artikel  [####################] 37/37
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Riana menjalankan: Read Manga
-[1]Riana       |18:55:56 | 02-12-2026| manga: 0/13 chapter belum completed
+[1]Riana       |03:38:27 | 03-12-2026| manga: 0/13 chapter belum completed
 --> [1]Riana menjalankan: Get Gift
-[1]Riana       |18:55:57 | 02-12-2026| gift: 3/12 belum diterima
-[1]Riana       |18:55:58 | 02-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Riana       |18:56:00 | 02-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Riana       |18:56:03 | 02-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Riana       |03:38:30 | 03-12-2026| gift: 3/12 belum diterima
+[1]Riana       |03:38:30 | 03-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Riana       |03:38:33 | 03-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Riana       |03:38:35 | 03-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Riana menjalankan: Setup Profile
-[1]Riana       |18:56:05 | 02-12-2026| profile: bio="https://x.com/rianaodelia" fav=oshi rewardAt=1791704659
-[1]Riana       |18:56:05 | 02-12-2026| profile: bonus sudah diklaim, skip
+[1]Riana       |03:38:38 | 03-12-2026| profile: bio="https://x.com/rianaodelia" fav=oshi rewardAt=1791704659
+[1]Riana       |03:38:38 | 03-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Riana menjalankan: Bind Wallet
-[1]Riana       |18:56:06 | 02-12-2026| wallet: sudah terikat CMuDxjYvrY... (solana)
+[1]Riana       |03:38:38 | 03-12-2026| wallet: sudah terikat CMuDxjYvrY... (solana)
 
 == RINGKASAN ==
-- Riana: daily=claimed | tasks OK 11/11 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Riana: daily=already | tasks OK 3/3 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 2 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
